@@ -85,11 +85,11 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="700" src="https://github-readme-stats.vercel.app/api?username=abhishekaryangiri&show_icons=true&theme=tokyonight" />
+  <img width="700" style="zoom:0.9" src="https://github-readme-stats.vercel.app/api?username=abhishekaryangiri&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img width="700" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekaryangiri&layout=compact&theme=tokyonight" />
+  <img width="700" style="zoom:0.9" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekaryangiri&layout=compact&theme=tokyonight" />
 </p>
 
 <p align="center">
